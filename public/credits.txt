@@ -1,0 +1,360 @@
+Photo credits
+=============
+
+Every photograph on this site comes from Wikimedia Commons and is stored in /img.
+Files were resized by Wikimedia's thumbnailer; no other changes were made.
+Downloaded 25 November 2026.
+
+2011-dubrownik-pa-ac-sponza-01-*.jpg
+  Title:   2011_Dubrownik,_Pałac_Sponza_(01).jpg
+  Author:  Marcin Konsek
+  Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source:  https://commons.wikimedia.org/wiki/File:2011_Dubrownik,_Pa%C5%82ac_Sponza_(01).jpg
+
+2011-dubrownik-plaza-banje-*.jpg
+  Title:   2011_Dubrownik,_Plaża_Banje.jpg
+  Author:  Marcin Konsek
+  Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source:  https://commons.wikimedia.org/wiki/File:2011_Dubrownik,_Pla%C5%BCa_Banje.jpg
+
+30-12-16-dubrovnik-lovrijenac-gradac-park-09-31980147555-*.jpg
+  Title:   30.12.16_Dubrovnik_Lovrijenac_Gradac_Park_09_(31980147555).jpg
+  Author:  donald judge
+  Licence: CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
+  Source:  https://commons.wikimedia.org/wiki/File:30.12.16_Dubrovnik_Lovrijenac_Gradac_Park_09_(31980147555).jpg
+
+arboretum-trsteno-by-pudelek-*.jpg
+  Title:   Arboretum_Trsteno_(by_Pudelek).JPG
+  Author:  Pudelek (Marcin Szala)
+  Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source:  https://commons.wikimedia.org/wiki/File:Arboretum_Trsteno_(by_Pudelek).JPG
+
+banje-beach-*.jpg
+  Title:   Banje_Beach.jpg
+  Author:  Chris Brown
+  Licence: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
+  Source:  https://commons.wikimedia.org/wiki/File:Banje_Beach.jpg
+
+cattedrale-di-dubrovnik-ext-01-*.jpg
+  Title:   Cattedrale_di_dubrovnik,_ext._01.JPG
+  Author:  Sailko
+  Licence: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)
+  Source:  https://commons.wikimedia.org/wiki/File:Cattedrale_di_dubrovnik,_ext._01.JPG
+
+cavtat-*.jpg
+  Title:   Cavtat.JPG
+  Author:  Luu
+  Licence: Public domain
+  Source:  https://commons.wikimedia.org/wiki/File:Cavtat.JPG
+
+city-walls-panoramio-raki-man-*.jpg
+  Title:   City_Walls_-_panoramio_-_Raki_Man.jpg
+  Author:  Raki_Man
+  Licence: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)
+  Source:  https://commons.wikimedia.org/wiki/File:City_Walls_-_panoramio_-_Raki_Man.jpg
+
+croatia-01239-the-peristil-9551533404-*.jpg
+  Title:   Croatia-01239_-_The_Peristil_(9551533404).jpg
+  Author:  Dennis G. Jarvis
+  Licence: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
+  Source:  https://commons.wikimedia.org/wiki/File:Croatia-01239_-_The_Peristil_(9551533404).jpg
+
+croatia-harbor-of-hvar-and-pakleni-islands-2006-*.jpg
+  Title:   Croatia_-_Harbor_of_Hvar_and_Pakleni_islands_2006.jpg
+  Author:  No machine-readable author provided. Nafu assumed (based on copyright claims).
+  Licence: CC BY-SA 3.0 (http://creativecommons.org/licenses/by-sa/3.0/)
+  Source:  https://commons.wikimedia.org/wiki/File:Croatia_-_Harbor_of_Hvar_and_Pakleni_islands_2006.jpg
+
+cross-on-marjan-hill-split-*.jpg
+  Title:   Cross_on_Marjan_hill,_Split.jpg
+  Author:  Bernard Gagnon
+  Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source:  https://commons.wikimedia.org/wiki/File:Cross_on_Marjan_hill,_Split.jpg
+
+dubrovnik-57-*.jpg
+  Title:   Dubrovnik_(57).JPG
+  Author:  JoJan
+  Licence: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)
+  Source:  https://commons.wikimedia.org/wiki/File:Dubrovnik_(57).JPG
+
+dubrovnik-as-seen-from-sr-september-2017-*.jpg
+  Title:   Dubrovnik_as_seen_from_Srđ_-_September_2017.jpg
+  Author:  Martin Falbisoner
+  Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source:  https://commons.wikimedia.org/wiki/File:Dubrovnik_as_seen_from_Sr%C4%91_-_September_2017.jpg
+
+dubrovnik-baszta-minceta-minceta-tower-panoramio-*.jpg
+  Title:   Dubrovnik_-_baszta_Minceta_-_Minceta_tower_-_panoramio.jpg
+  Author:  Andrzej Harassek
+  Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source:  https://commons.wikimedia.org/wiki/File:Dubrovnik_-_baszta_Minceta_-_Minceta_tower_-_panoramio.jpg
+
+dubrovnik-gunduliceva-poljana-50247090613-*.jpg
+  Title:   Dubrovnik_Gundulićeva_poljana_(50247090613).jpg
+  Author:  Jorge Franganillo
+  Licence: CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
+  Source:  https://commons.wikimedia.org/wiki/File:Dubrovnik_Gunduli%C4%87eva_poljana_(50247090613).jpg
+
+dubrovnik-gunduliceva-poljana-50247731631-*.jpg
+  Title:   Dubrovnik_Gundulićeva_poljana_(50247731631).jpg
+  Author:  Jorge Franganillo
+  Licence: CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
+  Source:  https://commons.wikimedia.org/wiki/File:Dubrovnik_Gunduli%C4%87eva_poljana_(50247731631).jpg
+
+dubrovnik-gunduliceva-poljana-50247731896-*.jpg
+  Title:   Dubrovnik_Gundulićeva_poljana_(50247731896).jpg
+  Author:  Jorge Franganillo
+  Licence: CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
+  Source:  https://commons.wikimedia.org/wiki/File:Dubrovnik_Gunduli%C4%87eva_poljana_(50247731896).jpg
+
+dubrovnik-old-town-from-minceta-tower-*.jpg
+  Title:   Dubrovnik_Old_Town_From_Minčeta_Tower.jpg
+  Author:  Sumitsurai
+  Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source:  https://commons.wikimedia.org/wiki/File:Dubrovnik_Old_Town_From_Min%C4%8Deta_Tower.jpg
+
+dubrovnik-s-24-*.jpg
+  Title:   Dubrovnik_s_24.jpg
+  Author:  Miroslav.vajdic
+  Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source:  https://commons.wikimedia.org/wiki/File:Dubrovnik_s_24.jpg
+
+dubrovnik-stradun-by-pudelek-*.jpg
+  Title:   Dubrovnik_-_Stradun_(by_Pudelek).JPG
+  Author:  Pudelek (Marcin Szala)
+  Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source:  https://commons.wikimedia.org/wiki/File:Dubrovnik_-_Stradun_(by_Pudelek).JPG
+
+fort-lovrijenac-dubrovnik-*.jpg
+  Title:   Fort_Lovrijenac_-_Dubrovnik.jpg
+  Author:  Sumitsurai
+  Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source:  https://commons.wikimedia.org/wiki/File:Fort_Lovrijenac_-_Dubrovnik.jpg
+
+fort-lovrijenac-in-dubrovnik-*.jpg
+  Title:   Fort_Lovrijenac_In_Dubrovnik.jpg
+  Author:  Sumitsurai
+  Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source:  https://commons.wikimedia.org/wiki/File:Fort_Lovrijenac_In_Dubrovnik.jpg
+
+fort-lovrijenac-seen-from-the-ante-starcevica-road-dubrovnik-croatia-p-*.jpg
+  Title:   Fort_Lovrijenac_seen_from_the_Ante_Starčevića_road,_Dubrovnik,_Croatia_(PPL1-Corrected)_julesvernex2.jpg
+  Author:  Jules Verne Times Two
+  Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+  Source:  https://commons.wikimedia.org/wiki/File:Fort_Lovrijenac_seen_from_the_Ante_Star%C4%8Devi%C4%87a_road,_Dubrovnik,_Croatia_(PPL1-Corrected)_julesvernex2.jpg
+
+game-of-thrones-dubrovnik-minceta-tower-*.jpg
+  Title:   Game_of_Thrones_-_Dubrovnik_Minceta_Tower.jpg
+  Author:  Kigsz
+  Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source:  https://commons.wikimedia.org/wiki/File:Game_of_Thrones_-_Dubrovnik_Minceta_Tower.jpg
+
+gruz-dubrovnik-5-svibnja-2014-*.jpg
+  Title:   Gruž_(Dubrovnik)_5._svibnja_2014.JPG
+  Author:  August Dominus
+  Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source:  https://commons.wikimedia.org/wiki/File:Gru%C5%BE_(Dubrovnik)_5._svibnja_2014.JPG
+
+houses-of-hvar-town-5969971072-*.jpg
+  Title:   Houses_of_Hvar_Town_(5969971072).jpg
+  Author:  Alex Proimos from Sydney, Australia
+  Licence: CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
+  Source:  https://commons.wikimedia.org/wiki/File:Houses_of_Hvar_Town_(5969971072).jpg
+
+isla-de-lokrum-croacia-2014-04-14-dd-01-*.jpg
+  Title:   Isla_de_Lokrum,_Croacia,_2014-04-14,_DD_01.JPG
+  Author:  Diego Delso
+  Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source:  https://commons.wikimedia.org/wiki/File:Isla_de_Lokrum,_Croacia,_2014-04-14,_DD_01.JPG
+
+ivy-genus-parthenocissus-on-a-wall-riva-promenade-split-croatia-ppl1-c-*.jpg
+  Title:   Ivy_(genus_Parthenocissus)_on_a_wall,_Riva_promenade,_Split,_Croatia_(PPL1-Corrected)_julesvernex2.jpg
+  Author:  Jules Verne Times Two
+  Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source:  https://commons.wikimedia.org/wiki/File:Ivy_(genus_Parthenocissus)_on_a_wall,_Riva_promenade,_Split,_Croatia_(PPL1-Corrected)_julesvernex2.jpg
+
+klis-iz-zraka-*.jpg
+  Title:   Klis_iz_zraka.jpg
+  Author:  Općina Klis
+  Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source:  https://commons.wikimedia.org/wiki/File:Klis_iz_zraka.jpg
+
+lapad-beach-at-sunset-dubrovnik-croatia-ppl2-enhanced-julesvernex2-*.jpg
+  Title:   Lapad_Beach_at_sunset,_Dubrovnik,_Croatia,_(PPL2-Enhanced)_julesvernex2.jpg
+  Author:  Jules Verne Times Two
+  Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+  Source:  https://commons.wikimedia.org/wiki/File:Lapad_Beach_at_sunset,_Dubrovnik,_Croatia,_(PPL2-Enhanced)_julesvernex2.jpg
+
+lapad-beach-at-sunset-dubrovnik-croatia-ppl2-enhanced-julesvernex2-2-*.jpg
+  Title:   Lapad_Beach_at_sunset,_Dubrovnik,_Croatia,_(PPL2-Enhanced)_julesvernex2-2.jpg
+  Author:  Jules Verne Times Two
+  Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+  Source:  https://commons.wikimedia.org/wiki/File:Lapad_Beach_at_sunset,_Dubrovnik,_Croatia,_(PPL2-Enhanced)_julesvernex2-2.jpg
+
+lokrum-island-and-adriatic-sea-from-dubrovnik-at-dusk-2023-*.jpg
+  Title:   Lokrum_island_and_Adriatic_Sea_from_Dubrovnik_at_dusk_2023.jpg
+  Author:  Furkan Akkurt
+  Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source:  https://commons.wikimedia.org/wiki/File:Lokrum_island_and_Adriatic_Sea_from_Dubrovnik_at_dusk_2023.jpg
+
+lokrum-island-croatia-*.jpg
+  Title:   Lokrum_Island,_Croatia.jpg
+  Author:  Bernard Gagnon
+  Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source:  https://commons.wikimedia.org/wiki/File:Lokrum_Island,_Croatia.jpg
+
+luka-gruz-*.jpg
+  Title:   Luka_Gruž.jpg
+  Author:  Bracodbk
+  Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source:  https://commons.wikimedia.org/wiki/File:Luka_Gru%C5%BE.jpg
+
+main-street-dubrovnik-1-*.jpg
+  Title:   Main_street-Dubrovnik-1.jpg
+  Author:  László Szalai (Beyond silence)
+  Licence: Public domain
+  Source:  https://commons.wikimedia.org/wiki/File:Main_street-Dubrovnik-1.jpg
+
+museo-cultural-historico-de-dubrovnik-exterior-001-*.jpg
+  Title:   Museo_Cultural_Histórico_de_Dubrovnik_-_Exterior_-_001.jpg
+  Author:  Américo Toledano
+  Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source:  https://commons.wikimedia.org/wiki/File:Museo_Cultural_Hist%C3%B3rico_de_Dubrovnik_-_Exterior_-_001.jpg
+
+old-town-split-p1080912-*.jpg
+  Title:   Old_Town,_Split_(P1080912).jpg
+  Author:  Matti Blume
+  Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source:  https://commons.wikimedia.org/wiki/File:Old_Town,_Split_(P1080912).jpg
+
+old-town-split-p1080914-hdr-*.jpg
+  Title:   Old_Town,_Split_(P1080914-HDR).jpg
+  Author:  Matti Blume
+  Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source:  https://commons.wikimedia.org/wiki/File:Old_Town,_Split_(P1080914-HDR).jpg
+
+panorama-of-dubrovnik-as-seen-from-sr-september-2017-*.jpg
+  Title:   Panorama_of_Dubrovnik_as_seen_from_Srđ_-_September_2017.jpg
+  Author:  Martin Falbisoner
+  Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source:  https://commons.wikimedia.org/wiki/File:Panorama_of_Dubrovnik_as_seen_from_Sr%C4%91_-_September_2017.jpg
+
+park-gradac-dubrovnik-*.jpg
+  Title:   Park_Gradac_(Dubrovnik).JPG
+  Author:  August Dominus
+  Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source:  https://commons.wikimedia.org/wiki/File:Park_Gradac_(Dubrovnik).JPG
+
+pile-gate-dubrovnik-01-*.jpg
+  Title:   Pile_Gate,_Dubrovnik_01.jpg
+  Author:  Bernard Gagnon
+  Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source:  https://commons.wikimedia.org/wiki/File:Pile_Gate,_Dubrovnik_01.jpg
+
+pile-gate-dubrovnik-02-*.jpg
+  Title:   Pile_Gate,_Dubrovnik_02.jpg
+  Author:  Bernard Gagnon
+  Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source:  https://commons.wikimedia.org/wiki/File:Pile_Gate,_Dubrovnik_02.jpg
+
+rector-s-palace-01-*.jpg
+  Title:   Rector's_palace_01.jpg
+  Author:  Bernard Gagnon
+  Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source:  https://commons.wikimedia.org/wiki/File:Rector%27s_palace_01.jpg
+
+rupe-granary-dubrovnik-*.jpg
+  Title:   RUPE_GRANARY,_DUBROVNIK.jpg
+  Author:  JERRYE AND ROY KLOTZ MD
+  Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source:  https://commons.wikimedia.org/wiki/File:RUPE_GRANARY,_DUBROVNIK.jpg
+
+saint-blaise-s-church-dubrovnik-september-2017-*.jpg
+  Title:   Saint_Blaise's_Church,_Dubrovnik_-_September_2017.jpg
+  Author:  Martin Falbisoner
+  Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source:  https://commons.wikimedia.org/wiki/File:Saint_Blaise%27s_Church,_Dubrovnik_-_September_2017.jpg
+
+saint-ignatius-church-dubrovnik-september-2017-*.jpg
+  Title:   Saint_Ignatius_Church,_Dubrovnik_-_September_2017.jpg
+  Author:  Martin Falbisoner
+  Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source:  https://commons.wikimedia.org/wiki/File:Saint_Ignatius_Church,_Dubrovnik_-_September_2017.jpg
+
+spanish-fortress-hvar-01-*.jpg
+  Title:   Spanish_Fortress,_Hvar_01.jpg
+  Author:  Bernard Gagnon
+  Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source:  https://commons.wikimedia.org/wiki/File:Spanish_Fortress,_Hvar_01.jpg
+
+split-a-view-from-marjan-panoramio-*.jpg
+  Title:   Split_-_a_view_from_Marjan_-_panoramio.jpg
+  Author:  dominkod
+  Licence: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)
+  Source:  https://commons.wikimedia.org/wiki/File:Split_-_a_view_from_Marjan_-_panoramio.jpg
+
+split-bw-2024-10-02-13-14-50-cropped-*.jpg
+  Title:   Split_BW_2024-10-02_13-14-50_(cropped).jpg
+  Author:  Berthold Werner
+  Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source:  https://commons.wikimedia.org/wiki/File:Split_BW_2024-10-02_13-14-50_(cropped).jpg
+
+split-mestrovic-galerie-01-*.jpg
+  Title:   Split-Mestrovic-Galerie-01.jpg
+  Author:  SchiDD
+  Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source:  https://commons.wikimedia.org/wiki/File:Split-Mestrovic-Galerie-01.jpg
+
+sponza-palace-dubrovnik-02-*.jpg
+  Title:   Sponza_Palace,_Dubrovnik_02.jpg
+  Author:  Bernard Gagnon
+  Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source:  https://commons.wikimedia.org/wiki/File:Sponza_Palace,_Dubrovnik_02.jpg
+
+steps-up-to-st-ignatius-church-dubrovnik-croatia-*.jpg
+  Title:   STEPS_UP_TO_ST._IGNATIUS_CHURCH,_DUBROVNIK,_CROATIA.jpg
+  Author:  JERRYE AND ROY KLOTZ MD
+  Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+  Source:  https://commons.wikimedia.org/wiki/File:STEPS_UP_TO_ST._IGNATIUS_CHURCH,_DUBROVNIK,_CROATIA.jpg
+
+stradun-dubrovnik-september-2017-*.jpg
+  Title:   Stradun,_Dubrovnik_-_September_2017.jpg
+  Author:  Martin Falbisoner
+  Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source:  https://commons.wikimedia.org/wiki/File:Stradun,_Dubrovnik_-_September_2017.jpg
+
+strand-bacvice-in-split-kroatien-48608740097-*.jpg
+  Title:   Strand_Bacvice_in_Split,_Kroatien_(48608740097).jpg
+  Author:  dronepicr
+  Licence: CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
+  Source:  https://commons.wikimedia.org/wiki/File:Strand_Bacvice_in_Split,_Kroatien_(48608740097).jpg
+
+view-of-dubrovnik-from-atop-the-city-walls-43-30084998281-*.jpg
+  Title:   View_of_Dubrovnik_from_atop_the_city_walls_(43)_(30084998281).jpg
+  Author:  Richard Mortel from Riyadh, Saudi Arabia
+  Licence: CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
+  Source:  https://commons.wikimedia.org/wiki/File:View_of_Dubrovnik_from_atop_the_city_walls_(43)_(30084998281).jpg
+
+walls-of-dubrovnik-10-*.jpg
+  Title:   Walls_of_Dubrovnik-10.jpg
+  Author:  László Szalai (Beyond silence)
+  Licence: Public domain
+  Source:  https://commons.wikimedia.org/wiki/File:Walls_of_Dubrovnik-10.jpg
+
+walls-of-dubrovnik-3-*.jpg
+  Title:   Walls_of_Dubrovnik-3.jpg
+  Author:  László Szalai (Beyond silence)
+  Licence: Public domain
+  Source:  https://commons.wikimedia.org/wiki/File:Walls_of_Dubrovnik-3.jpg
+
+walls-of-dubrovnik-7-*.jpg
+  Title:   Walls_of_Dubrovnik-7.jpg
+  Author:  László Szalai (Beyond silence)
+  Licence: Public domain
+  Source:  https://commons.wikimedia.org/wiki/File:Walls_of_Dubrovnik-7.jpg
+
+zlatni-rat-beach-twist-bol-brac-croatia-*.jpg
+  Title:   Zlatni_rat_beach_twist_-_Bol_Brac_Croatia.jpg
+  Author:  Marin0110
+  Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+  Source:  https://commons.wikimedia.org/wiki/File:Zlatni_rat_beach_twist_-_Bol_Brac_Croatia.jpg

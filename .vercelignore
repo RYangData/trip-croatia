@@ -1,0 +1,12 @@
+# Keep working notes, agent tooling and local env files out of deployments.
+node_modules
+.next
+.vercel
+.DS_Store
+*.log
+.env*
+.claude
+.playwright-mcp
+MAP_GUIDE.md
+DESIGN.md
+_private

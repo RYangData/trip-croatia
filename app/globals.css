@@ -1,0 +1,242 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Bura Light. Tokens and rules are documented in DESIGN.md. */
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+  font-synthesis: none;
+}
+
+body {
+  @apply bg-stone font-body text-ink antialiased;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* Room for the phone tab bar. */
+@media (max-width: 767px) {
+  body {
+    padding-bottom: calc(4.5rem + env(safe-area-inset-bottom));
+  }
+}
+
+/* Outfit has no italic, so emphasis borrows Literata's. */
+em {
+  font-family: var(--font-display), Georgia, serif;
+  font-style: italic;
+}
+
+strong {
+  font-weight: 600;
+}
+
+:focus-visible {
+  outline: 2px solid #0b5a75;
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@layer components {
+  /* ——— The type scale: seven styles, nothing else ——— */
+  .t-display {
+    @apply font-display font-normal text-ink;
+    font-size: clamp(3.5rem, 13vw, 8rem);
+    line-height: 0.95;
+    letter-spacing: -0.02em;
+  }
+  .t-h1 {
+    @apply font-display font-normal text-ink;
+    font-size: clamp(2rem, 4.5vw, 3rem);
+    line-height: 1.08;
+    letter-spacing: -0.015em;
+  }
+  .t-h2 {
+    @apply font-display font-medium text-ink;
+    font-size: 1.375rem;
+    line-height: 1.2;
+    letter-spacing: -0.005em;
+  }
+  .t-h3 {
+    @apply font-display font-medium text-ink;
+    font-size: 1.125rem;
+    line-height: 1.3;
+  }
+  .t-body {
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+  .t-caption {
+    font-size: 0.875rem;
+    line-height: 1.5;
+  }
+  .t-label {
+    @apply font-body font-semibold uppercase;
+    font-size: 0.75rem;
+    line-height: 1.3;
+    letter-spacing: 0.12em;
+  }
+
+  /* ——— The one card ——— */
+  .card {
+    @apply rounded-card border border-line bg-card p-5;
+    transition: border-color 180ms ease, box-shadow 180ms ease;
+  }
+  /* States on the same card: selected and visited change the border only. */
+  .card[data-state="active"] {
+    @apply border-sea;
+    box-shadow: 0 0 0 1px #0b5a75;
+  }
+  .card[data-state="done"] {
+    @apply border-done;
+  }
+  .card[data-state="fav"] {
+    border-color: #e0a100;
+  }
+
+  /* ——— Frosted glass: only over the photograph, the nav and the palette ——— */
+  .glass {
+    background: rgba(246, 244, 239, 0.84);
+    -webkit-backdrop-filter: blur(18px) saturate(1.3);
+    backdrop-filter: blur(18px) saturate(1.3);
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.75),
+      0 1px 2px rgba(22, 36, 44, 0.08),
+      0 14px 34px -14px rgba(22, 36, 44, 0.3);
+  }
+
+  /* ——— Buttons: one pill, two weights ——— */
+  .btn {
+    @apply t-label inline-flex items-center justify-center gap-2 rounded-full px-4;
+    min-height: 2.5rem;
+    transition: background-color 180ms ease, border-color 180ms ease,
+      color 180ms ease, transform 180ms ease;
+  }
+  @media (pointer: coarse) {
+    .btn {
+      min-height: 2.75rem;
+    }
+  }
+  .btn-primary {
+    @apply bg-sea text-white hover:bg-sea-deep;
+  }
+  .btn-quiet {
+    @apply border border-ink/50 bg-transparent text-ink hover:border-sea hover:text-sea;
+  }
+  .btn-quiet[aria-pressed="true"],
+  .btn-quiet[aria-checked="true"] {
+    @apply border-sea bg-sea text-white;
+  }
+  .btn-quiet[data-tone="done"][aria-pressed="true"] {
+    @apply border-done bg-done text-white;
+  }
+
+  /* Small status word. Not interactive. */
+  .tag {
+    @apply t-label inline-flex items-center rounded-full bg-stone-deep px-2.5 py-1 text-ink-soft;
+  }
+  .tag-sea {
+    @apply bg-sea text-white;
+  }
+  .tag-open {
+    @apply bg-done-tint text-done;
+  }
+
+  .link {
+    @apply font-semibold text-sea underline decoration-sea/40 underline-offset-4 transition-colors hover:decoration-sea;
+  }
+
+  /* A personal detail that was removed on purpose. The value is not in the
+     source; this chip stands where it was. */
+  .private {
+    @apply inline-flex items-center whitespace-nowrap rounded-full border border-dashed border-ink-soft bg-stone-deep px-2 align-baseline font-body font-medium text-ink-soft;
+    font-size: 0.75rem;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+  }
+
+  /* A note that is not a card: a hairline, a label, a sentence. */
+  .note {
+    @apply border-t border-line pt-4;
+  }
+}
+
+/* The hero button: the action at rest, the outcome on hover. Both labels sit
+   in the same grid cell so the button never changes size. */
+.cta-win {
+  display: inline-grid;
+}
+.cta-win > span {
+  grid-area: 1 / 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  transition: opacity 180ms ease, transform 180ms ease;
+}
+.cta-win .cta-out {
+  opacity: 0;
+  transform: translateY(6px);
+}
+.cta-win:hover,
+.cta-win:focus-visible {
+  transform: translateY(-1px);
+}
+.cta-win:hover .cta-do,
+.cta-win:focus-visible .cta-do {
+  opacity: 0;
+  transform: translateY(-6px);
+}
+.cta-win:hover .cta-out,
+.cta-win:focus-visible .cta-out {
+  opacity: 1;
+  transform: translateY(0);
+}
+.cta-win:hover .cta-arrow,
+.cta-win:focus-visible .cta-arrow {
+  animation: nudge 0.9s ease-in-out infinite;
+}
+@keyframes nudge {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(4px); }
+}
+
+/* Leaflet, dressed to match. */
+.leaflet-popup-content-wrapper {
+  border-radius: 16px !important;
+  background: #fffefb !important;
+  color: #16242c !important;
+  border: 1px solid #dcd6c8 !important;
+  box-shadow: 0 14px 34px -14px rgba(22, 36, 44, 0.3) !important;
+}
+.leaflet-popup-tip {
+  background: #fffefb !important;
+}
+.leaflet-container {
+  font-family: var(--font-body), sans-serif !important;
+  background: #e3eef2 !important;
+  z-index: 0;
+}
+.leaflet-container a.leaflet-popup-close-button {
+  width: 32px;
+  height: 32px;
+  font-size: 20px;
+  line-height: 32px;
+  color: #4d5b62;
+}
