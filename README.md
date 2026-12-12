@@ -4,7 +4,7 @@ A web app for a five-day trip for two to Dubrovnik and Split (8 to 12 July 2026,
 
 The app was built with coding agents working from a written brief and a design spec (`DESIGN.md`), with the owner reviewing each step in a browser. `MAP_GUIDE.md` is a write-up of how the map was built.
 
-Live: https://holiday-app.vercel.app (Vercel project `holiday-app`)
+Live: https://holiday-app-tan.vercel.app (Vercel project `holiday-app`)
 
 ## Features
 
